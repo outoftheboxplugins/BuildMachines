@@ -13,7 +13,7 @@ jobs:
     name: 📦 Package Plugin
     strategy:
       matrix:
-        version: ['5.6', '5.7', '5.8']
+        version: ['5.7', '5.8', '5.9']
     steps:
       - uses: actions/checkout@v4
       
